@@ -1,0 +1,55 @@
+===== HOME DIRECTORY CONTENTS =====
+total 52
+drwxr-x--- 8 nishantahlawat nishantahlawat 4096 Dec  1 18:00 .
+drwxr-xr-x 3 root           root           4096 Nov 30 16:35 ..
+-rw------- 1 nishantahlawat nishantahlawat 3267 Dec  1 17:32 .bash_history
+-rw-r--r-- 1 nishantahlawat nishantahlawat  220 Nov 30 16:35 .bash_logout
+-rw-r--r-- 1 nishantahlawat nishantahlawat 3771 Nov 30 16:35 .bashrc
+drwxr-x--- 4 nishantahlawat nishantahlawat 4096 Nov 30 16:38 .cache
+drwxr-x--- 3 nishantahlawat nishantahlawat 4096 Nov 30 16:38 .config
+-rw-r--r-- 1 nishantahlawat nishantahlawat   98 Nov 30 17:15 .gitconfig
+drwx------ 3 nishantahlawat nishantahlawat 4096 Nov 30 18:28 .local
+-rw-rw-r-- 1 nishantahlawat nishantahlawat    0 Dec  1 17:30 .motd_shown
+-rw-r--r-- 1 nishantahlawat nishantahlawat  807 Nov 30 16:35 .profile
+drwxr-xr-x 8 nishantahlawat nishantahlawat 4096 Dec  1 18:15 DeveloperPortfolio
+drwxr-xr-x 2 nishantahlawat nishantahlawat 4096 Nov 30 18:34 DeveloperPortfolio_Backups
+drwxr-xr-x 2 nishantahlawat nishantahlawat 4096 Nov 30 18:34 backup_test
+
+===== FIRST 10 RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24284 15460 ?        Ss   08:39   0:02 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  08:39   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   08:39   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  08:39   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50648 18540 ?        S<s  08:39   0:01 /usr/lib/systemd/systemd-journald
+systemd+      82  0.0  0.1  22416 14476 ?        Ss   08:39   0:00 /usr/lib/systemd/systemd-resolved
+root          89  0.0  0.1  34848 12068 ?        Ss   08:39   0:12 /usr/lib/systemd/systemd-udevd
+root         109  0.0  0.0   2888  1944 ?        Ss   08:39   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         110  0.0  0.0   4472  3080 ?        Ss   08:39   0:00 /usr/sbin/cron -f -P
+
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  125G  351G  27% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  955G   1% /
+none            3.8G  252K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  548K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             476G  125G  351G  27% /mnt/c
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           768M   12K  768M   1% /run/user/1000
+
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       534Mi       6.9Gi       4.3Mi       176Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
