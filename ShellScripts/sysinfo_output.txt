@@ -1,0 +1,21 @@
+============================================================
+SYSTEM INFORMATION REPORT
+Name: Nishant Ahlawat | Roll No: <Your Roll Number> | Date: Thu Dec  3 02:28:53 UTC 2026
+============================================================
+
+[CPU Information]
+Model : Intel(R) Core(TM) Ultra 5 225U
+Cores : 14
+
+[Memory Usage]
+Total: 7.5Gi | Used: 532Mi
+
+[Top 3 Processes by CPU Usage]
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.1  24156 15492 ?        Ss   02:23   0:00 /sbin/init
+root         134  0.1  0.3  44096 29852 ?        Ss   02:23   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          90  0.1  0.1  34848 12140 ?        Ss   02:23   0:00 /usr/lib/systemd/systemd-udevd
+
+============================================================
+Report generated successfully.
+============================================================
